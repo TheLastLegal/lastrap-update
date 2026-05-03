@@ -1,8 +1,8 @@
 {
-    "latestVersion": "3.5.0",
+    "latestVersion": "3.5.2teste",
     "minVersion": "3.0.0",
-    "downloadUrl": "https://github.com/TheLastLegal/lastrap-update/releases/latest",
-    "changelog": "- Correção do sistema de Attach\n- Sistema de atualização automática via GitHub\n- Melhorias de estabilidade",
-    "releaseNotes": "- Correção do sistema de Attach\n- Sistema de atualização automática via GitHub\n- Melhorias de estabilidade",
+    "downloadUrl": "https://github.com/TheLastLegal/lastrap-update/releases/download/v3.5.2teste/update.zip",
+    "changelog": "Teste do sistema de updates real com a aba nova!",
+    "releaseNotes": "Aba nova adicionada",
     "forceUpdate": false
 }
