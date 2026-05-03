@@ -1,8 +1,6 @@
 {
-    "latestVersion": "3.5.2teste",
+    "latestVersion": "3.6.0",
     "minVersion": "3.0.0",
-    "downloadUrl": "https://github.com/TheLastLegal/lastrap-update/releases/download/v3.5.2teste/update.zip",
-    "changelog": "Teste do sistema de updates real com a aba nova!",
-    "releaseNotes": "Aba nova adicionada",
-    "forceUpdate": false
+    "downloadUrl": "https://github.com/TheLastLegal/lastrap-update/releases/download/v3.6.0/update.zip",
+    "changelog": "Update 3.6.0: Correção de traduções na UI, remoção de abas de teste, melhorias de estabilidade."
 }
