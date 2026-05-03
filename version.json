@@ -1,0 +1,8 @@
+{
+    "latestVersion": "3.5.0",
+    "minVersion": "3.0.0",
+    "downloadUrl": "https://github.com/TheLastLegal/lastrap-update/releases/latest",
+    "changelog": "- Correção do sistema de Attach\n- Sistema de atualização automática via GitHub\n- Melhorias de estabilidade",
+    "releaseNotes": "- Correção do sistema de Attach\n- Sistema de atualização automática via GitHub\n- Melhorias de estabilidade",
+    "forceUpdate": false
+}
